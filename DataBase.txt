@@ -1,0 +1,29 @@
+Family
+	- members
+		- Contribute/Post ?
+		- Details
+
+Events	(Pieces)
+	- Description
+	- People (Main, Others) - Allow Tagging
+	- Event Type
+		- Milestones/Chapters (Birthdays,Parties,New Baby, Weddings, Graduations, Annivasary, Trips) <-Predefined
+		- Is Recurring ?
+		- Remind Me ? (on Schedule)
+		- When, Freuency 
+Event Detail (Moments)
+	- Date/Time
+	- Event Code
+	- Occurance (1,2,3,..etc)
+	- Photos, Links, Locations(Maps)
+	
+Event Check List (Optional) ???
+	- Licence renewal
+	- immunization
+	
+Event Locations
+	- Where
+	
+Event Expenses (Optional)
+	- Budget 
+	- Expenses - allow to track multiple
